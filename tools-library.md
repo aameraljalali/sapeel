@@ -3,7 +3,7 @@
 سجلّ الأدوات والمستودعات التي يرسلها عامر لسهيل — كل أداة موثّقة: وش تسوي، تقييم سهيل بعد الفحص، وحالتها عندنا.
 يُحدَّث هذا الملف كل ما وصلت أداة جديدة.
 
-**علامات الحالة قدام كل بند (2026-12-15):** 🟢 مثبتة (388، منها ZapFlow مثبتة خاملة غير مفعّلة) — والمستبعد مكتوب قدامه «لم يتم التثبيت» بلون فئته: 🟡 تحتاج مفتاح/حساب/دفع (16) · 🟠 مكررة/مهملة (5) · 🟤 مرفوضة أمنياً (18). المجموع 427.
+**علامات الحالة قدام كل بند (2026-12-15):** 🟢 مثبتة (388، منها ZapFlow مثبتة خاملة غير مفعّلة) — والمستبعد مكتوب قدامه «لم يتم التثبيت» بلون فئته: 🟡 تحتاج مفتاح/حساب/دفع (16) · 🟠 مكررة/مهملة (5) · 🔴 مرفوضة أمنياً (18). المجموع 427.
 
 ---
 
@@ -445,7 +445,7 @@
 
 ---
 
-## 51. 🟤 لم يتم التثبيت — مرفوضة أمنياً | OBLITERATUS — `elder-plinius/OBLITERATUS`
+## 51. 🔴 لم يتم التثبيت — مرفوضة أمنياً | OBLITERATUS — `elder-plinius/OBLITERATUS`
 - **الرابط:** https://github.com/elder-plinius/OBLITERATUS
 - **وش تسوي:** مشروع من مجتمع Elder Plinius لإزالة قيود النماذج اللغوية (شعاره: «حطّم القيود التي تربطك»).
 - **النجوم والترخيص:** ⭐ 10,316 — AGPL-3.0 — أُنشئ 2026-03-03، Python، تطوير نشط.
@@ -616,7 +616,7 @@
 
 ---
 
-## 70. 🟤 لم يتم التثبيت — مرفوضة أمنياً | Hackintosh Dell Inspiron 15 3511 — `aditdotid/Hackintosh-Dell-Inspiron-15-3511`
+## 70. 🔴 لم يتم التثبيت — مرفوضة أمنياً | Hackintosh Dell Inspiron 15 3511 — `aditdotid/Hackintosh-Dell-Inspiron-15-3511`
 - **الرابط:** https://github.com/aditdotid/Hackintosh-Dell-Inspiron-15-3511
 - **وش تسوي:** ملفات OpenCore EFI ووسائط تثبيت لتشغيل macOS على لابتوب Dell Inspiron 15 3511 تحديداً.
 - **النجوم والترخيص:** ⭐ 7 — بدون ترخيص معلن — أُنشئ 2026-11-16، C++، آخر تحديث 2026-12-08.
@@ -661,7 +661,7 @@
 
 ---
 
-## 75. 🟤 لم يتم التثبيت — مرفوضة أمنياً | GhostTrack — `HunxByts/GhostTrack`
+## 75. 🔴 لم يتم التثبيت — مرفوضة أمنياً | GhostTrack — `HunxByts/GhostTrack`
 - **الرابط:** https://github.com/HunxByts/GhostTrack
 - **وش تسوي:** أداة تدّعي تتبع المواقع وأرقام الجوال (OSINT).
 - **النجوم والترخيص:** ⭐ 21,126 — بدون ترخيص — أُنشئ 2023-04-15، Python. ⚠️ المستودع مؤرشف.
@@ -778,7 +778,7 @@
 
 ---
 
-## 88. 🟤 لم يتم التثبيت — مرفوضة أمنياً | Seep Reverse Lab — `angusdevgo/Seep-Reverse-Lab`
+## 88. 🔴 لم يتم التثبيت — مرفوضة أمنياً | Seep Reverse Lab — `angusdevgo/Seep-Reverse-Lab`
 - **الرابط:** https://github.com/angusdevgo/Seep-Reverse-Lab
 - **وش تسوي:** منصة هندسة عكسية متعددة المنصات موجهة للوكلاء مع تدقيق صلاحيات جانب العميل.
 - **النجوم والترخيص:** ⭐ 2,679 — GPL-3.0 — أُنشئ 2026-09-23، Lua، تطوير نشط.
@@ -994,7 +994,7 @@
 
 ---
 
-## 112. 🟤 لم يتم التثبيت — مرفوضة أمنياً | Website Downloader — `AhmadIbrahiim/Website-downloader`
+## 112. 🔴 لم يتم التثبيت — مرفوضة أمنياً | Website Downloader — `AhmadIbrahiim/Website-downloader`
 - **الرابط:** https://github.com/AhmadIbrahiim/Website-downloader
 - **وش تسوي:** تنزيل كود أي موقع كاملاً مع كل أصوله (جافاسكريبت وتنسيقات وصور) بـNode.js.
 - **النجوم والترخيص:** ⭐ 6,673 — MIT — أُنشئ 2019-10-26، HTML، تطوير نشط.
@@ -1129,7 +1129,7 @@
 
 ---
 
-## 127. 🟤 لم يتم التثبيت — مرفوضة أمنياً | apk-reverse — `newliver666/apk-reverse`
+## 127. 🔴 لم يتم التثبيت — مرفوضة أمنياً | apk-reverse — `newliver666/apk-reverse`
 - **الرابط:** https://github.com/newliver666/apk-reverse (كما ورد في المنشور)
 - **وش تسوي:** مهارة وكيل للهندسة العكسية لتطبيقات أندرويد (حسب النسخ المرآة).
 - **النجوم والترخيص:** غير مؤكدة.
@@ -1140,7 +1140,7 @@
 
 ---
 
-## 128. 🟤 لم يتم التثبيت — مرفوضة أمنياً | ArcusX Loader 2.0 + UnlockTool — أداة صيانة جوالات (GSM)
+## 128. 🔴 لم يتم التثبيت — مرفوضة أمنياً | ArcusX Loader 2.0 + UnlockTool — أداة صيانة جوالات (GSM)
 - **الرابط:** https://gsmtools365.com/arcusx-loader/ (صفحة تعريفية) — مصدر الخبر منشور فيسبوك 2026-12-09.
 - **وش تسوي:** UnlockTool أداة ويندوز لفنيي الصيانة: فك FRP، تفليش، إزالة MiCloud وقفل الشاشة، دعم Samsung/Xiaomi/Oppo/Vivo/Huawei/Unisoc وiPad. وArcusX Loader 2.0 لودر خارجي يشغّلها، ويدعم إصدار UnlockTool 2026.11.23.0 (Samsung MTK V6 لشرائح MT6789/MT6878، iPad 9th Gen).
 - **النجوم والترخيص:** ليست مشروع GitHub — UnlockTool مدفوعة بالتفعيل، وArcusX لودر غير رسمي يتجاوز التفعيل.
@@ -1367,7 +1367,7 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ يُستخدم لتنزيل محتوى يملك عامر حق حفظه فقط، وترخيصه AGPL-3.0.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02i3tzVAU8h8vk5oJwTko72j1YQYzmvL4wHg7UWPgpnSRVCHNdZgfhJyQqfemvQhvDl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
 
-## 160. 🟤 لم يتم التثبيت — مرفوضة أمنياً | sherlock — `sherlock-project/sherlock`
+## 160. 🔴 لم يتم التثبيت — مرفوضة أمنياً | sherlock — `sherlock-project/sherlock`
 - **الرابط:** https://github.com/sherlock-project/sherlock
 - **وش تسوي:** أداة تبحث عن حسابات اسم مستخدم واحد عبر الشبكات الاجتماعية.
 - **النجوم والترخيص:** ⭐ 122,408 — MIT — Python، آخر تحديث 2026-12-11
@@ -1514,7 +1514,7 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ ترخيص AGPL له التزامات عند التوزيع/التقديم كخدمة.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0zGjzWfVQWeNjbmxzjMBVuDZcpUX6z9JY2CWmTSt4DQoqBtBH6HAarcu2hCuf5UNbl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
 
-## 181. 🟤 لم يتم التثبيت — مرفوضة أمنياً | Shannon — `KeygraphHQ/shannon`
+## 181. 🔴 لم يتم التثبيت — مرفوضة أمنياً | Shannon — `KeygraphHQ/shannon`
 - **الرابط:** https://github.com/KeygraphHQ/shannon
 - **وش تسوي:** مختبر اختراق ذكاء اصطناعي لتطبيقات الويب والـAPIs يحلّل الكود وينفذ استغلالات حقيقية لإثبات الثغرات.
 - **النجوم والترخيص:** ⭐ 52,950 — AGPL-3.0 — TypeScript، آخر تحديث 2026-12-11
@@ -1682,7 +1682,7 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **فحص مساعد (2026-12-11):** ✅ موجود (README وLICENSE قُرئا من GitHub)؛ بحث المستودعات لم يُظهره فلم أخمّن نجومه.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02AHWQLbqtWk7rZKeNxHXcmMGqC81CSB9kTdevohxaCM3WHTSTEp76LrDHypp3Zfw4l — لم تُثبّت ولم تُجرّب بعد.
 
-## 205. 🟤 لم يتم التثبيت — مرفوضة أمنياً | codex-with-chatgpt — `XiaoDuoYa/codex-with-chatgpt`
+## 205. 🔴 لم يتم التثبيت — مرفوضة أمنياً | codex-with-chatgpt — `XiaoDuoYa/codex-with-chatgpt`
 - **الرابط:** https://github.com/XiaoDuoYa/codex-with-chatgpt
 - **وش تسوي:** استخدام ChatGPT كعقل تخطيط مع بقاء Codex هو المنفّذ.
 - **النجوم والترخيص:** ⭐ 7,771 — MIT — TypeScript، آخر تحديث 2026-12-11
@@ -2235,7 +2235,7 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **فحص مساعد (2026-12-11):** ✅ موجود ونشط؛ تُحترم حقوق التصاميم الأصلية عند إعادة البناء.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك MedHachim: https://www.facebook.com/medhachimofficial/posts/pfbid0JvaKzsKKVfHvKKBLn48H2KrtQjs4X6WpUbGECxxGQ24PnmrM6sxFZfWsXXL3fgHpl — لم تُثبّت ولم تُجرّب بعد.
 
-## 284. 🟤 لم يتم التثبيت — مرفوضة أمنياً | Awesome OSINT Arsenal — `rawfilejson/awesome-osint-arsenal`
+## 284. 🔴 لم يتم التثبيت — مرفوضة أمنياً | Awesome OSINT Arsenal — `rawfilejson/awesome-osint-arsenal`
 - **الرابط:** https://github.com/rawfilejson/awesome-osint-arsenal
 - **وش تسوي:** ترسانة أدوات OSINT مفتوحة المصدر مع سكربت تثبيت
 - **النجوم والترخيص:** ⭐ 4,615 — MIT، آخر تحديث 2026-12-11
@@ -2789,7 +2789,7 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والنجوم والترخيص من مصدره.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/reel/2477439589333857/ — لم تُثبّت ولم تُجرّب بعد.
 
-## 363. 🟤 لم يتم التثبيت — مرفوضة أمنياً | system-prompts-and-models-of-ai-tools — `x1xhlol/system-prompts-and-models-of-ai-tools`
+## 363. 🔴 لم يتم التثبيت — مرفوضة أمنياً | system-prompts-and-models-of-ai-tools — `x1xhlol/system-prompts-and-models-of-ai-tools`
 - **الرابط:** https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools
 - **وش تسوي:** تجميع مجتمعي لبرومبتات النظام وأدوات ونماذج أدوات ذكاء اصطناعي معروفة
 - **النجوم والترخيص:** ⭐ 145,133 — GPL (حسب ملف الترخيص)، آخر تحديث 2026-12-11
@@ -2859,7 +2859,7 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid02W2A2MjJeNzGdmn8pv48W47gBJn4TmXq9e3PvViXC1p1PC13tTy3qP3TJqzA4EEApl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
 
-## 373. 🟤 لم يتم التثبيت — مرفوضة أمنياً | Awesome-Hacking — `Hack-with-Github/Awesome-Hacking`
+## 373. 🔴 لم يتم التثبيت — مرفوضة أمنياً | Awesome-Hacking — `Hack-with-Github/Awesome-Hacking`
 - **الرابط:** https://github.com/Hack-with-Github/Awesome-Hacking
 - **وش تسوي:** مجموعة قوائم Awesome لموارد الأمن واختبار الاختراق
 - **النجوم والترخيص:** ⭐ 127,899 — CC0-1.0، آخر تحديث 2026-12-11
@@ -2901,21 +2901,21 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid08M39BsFa9eTyQYeSaL7AAVzEe7JmiC15canzsQZ9g8mubqCVnizRT2JA11fWJXugl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
 
-## 379. 🟤 لم يتم التثبيت — مرفوضة أمنياً | PayloadsAllTheThings — `swisskyrepo/PayloadsAllTheThings`
+## 379. 🔴 لم يتم التثبيت — مرفوضة أمنياً | PayloadsAllTheThings — `swisskyrepo/PayloadsAllTheThings`
 - **الرابط:** https://github.com/swisskyrepo/PayloadsAllTheThings
 - **وش تسوي:** قائمة payloads وتقنيات تجاوز لأمن تطبيقات الويب وCTF
 - **النجوم والترخيص:** ⭐ 83,413 — MIT، آخر تحديث 2026-12-11
 - **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0iEATwSK7PgsDPh3QXiMstKekztbd9TgQajdWvEssJTu2pnrKDVE3XJ3Ai3Hw8u1il&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
 
-## 380. 🟤 لم يتم التثبيت — مرفوضة أمنياً | clash-verge-rev — `clash-verge-rev/clash-verge-rev`
+## 380. 🔴 لم يتم التثبيت — مرفوضة أمنياً | clash-verge-rev — `clash-verge-rev/clash-verge-rev`
 - **الرابط:** https://github.com/clash-verge-rev/clash-verge-rev
 - **وش تسوي:** عميل بروكسي بواجهة رسومية حديثة لويندوز وماك ولينكس
 - **النجوم والترخيص:** ⭐ 163,808 — GPL-3.0، آخر تحديث 2026-12-11
 - **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك إبراهيم زكى: https://www.facebook.com/permalink.php?story_fbid=pfbid0xyPTFJ17cbVbxvB7sWvWk7R8sRyHPfX435EHugcGnn3V9eoeFAArmvseR2PgoDKbl&id=61596995703889 — لم تُثبّت ولم تُجرّب بعد.
 
-## 381. 🟤 لم يتم التثبيت — مرفوضة أمنياً | v2rayN — `2dust/v2rayN`
+## 381. 🔴 لم يتم التثبيت — مرفوضة أمنياً | v2rayN — `2dust/v2rayN`
 - **الرابط:** https://github.com/2dust/v2rayN
 - **وش تسوي:** عميل بروكسي بواجهة رسومية يدعم Xray وsing-box
 - **النجوم والترخيص:** ⭐ 122,617 — GPL-3.0، آخر تحديث 2026-12-11
@@ -3006,7 +3006,7 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **فحص مساعد (2026-12-11):** ✅ موجود على GitHub بالاسم الحالي؛ تحقق الوجود والوصف والنجوم والترخيص من مصدره.
 - **الحالة عندنا:** 📥 مسجلة في الداشبورد والمستودع من منشور فيسبوك Hicham Taleb: https://www.facebook.com/geekhicham1/posts/pfbid02yDnGYjtQYk3yUrPJnp35pKP9BCNkJ9K4KQxwWTaQDsS4GCPtfPsYbjyA3Kk7BHZGl — لم تُثبّت ولم تُجرّب بعد.
 
-## 394. 🟤 لم يتم التثبيت — مرفوضة أمنياً | GeminiWatermarkTool — `allenk/GeminiWatermarkTool`
+## 394. 🔴 لم يتم التثبيت — مرفوضة أمنياً | GeminiWatermarkTool — `allenk/GeminiWatermarkTool`
 - **الرابط:** https://github.com/allenk/GeminiWatermarkTool
 - **وش تسوي:** أداة للتعامل مع العلامة المائية لصور Gemini وVeo
 - **النجوم والترخيص:** ⭐ 3,139 — MIT، آخر تحديث 2026-12-11
@@ -3133,7 +3133,7 @@ _آخر تحديث: الخميس 10 ديسمبر 2026_
 - **فحص سهيل (2026-12-15):** ✅ حقيقي، تحقق من مستودعه ومصادر مستقلة؛ المحرك الافتراضي k2-fsa/OmniVoice، ومتاح ويندوز وماك ولينكس وأندرويد وiOS، مع نسختين اختياريتين مدفوعتين (Pro وCloud) والنسخة المحلية مجانية بدون حساب
 - **الحالة عندنا:** 📥 مسجلة في المستودع من منشور فيسبوك «كل يوم معلومه جديده» بتاريخ 2026-12-14 بأمر عامر — وجُرّب استنساخ صوته بمحرك OmniVoice مباشرة على CPU عند سهيل (2026-12-15): النطق العربي مفهوم كاملاً تقريباً، والتوليد بطيء (~4.5 دقائق لنحو 17 ثانية صوت)
 
-## 412. 🟤 لم يتم التثبيت — مرفوضة أمنياً | Auto Approve for Muse — `homieyangg/muse-auto-approve`
+## 412. 🔴 لم يتم التثبيت — مرفوضة أمنياً | Auto Approve for Muse — `homieyangg/muse-auto-approve`
 - **الرابط:** https://github.com/homieyangg/muse-auto-approve
 - **وش تسوي:** إضافة Chrome تضغط Allow تلقائياً على بطاقات موافقة Muse عشان المهام الطويلة والمجدولة ما توقف بانتظار الموافقة؛ فيها وضعان: «الموثوق فقط» (قائمة بيضاء يحددها المستخدم) و«السماح بالكل»، وتحتاج تبويب muse.ai مفتوحاً
 - **المجال:** Muse | أتمتة | إضافة متصفح
